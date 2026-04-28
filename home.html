@@ -1,0 +1,148 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GU Blog</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://getbootstrap.com/docs/4.0/dist/css/bootstrap.min.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'css/blog.css' %}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header class="py-3">
+        <div class="row align-items-center">
+
+            <!-- LOGO -->
+            <div class="col-md-3">
+                <h3>
+                    <a href="/" class="text-dark text-decoration-none">GU Blog</a>
+                </h3>
+            </div>
+
+            <!-- SEARCH -->
+            <div class="col-md-6">
+                <form class="form-inline justify-content-center">
+                    <input class="form-control form-control-sm mr-2 w-75"
+                           type="search"
+                           placeholder="Search blog posts..."
+                           aria-label="Search">
+
+                    <button class="btn btn-outline-success btn-sm" type="submit">
+                        Search
+                    </button>
+                </form>
+            </div>
+
+            <!-- LOGIN / REGISTER -->
+            <div class="col-md-3 text-right">
+                <a href="#" class="btn btn-warning btn-sm">Login</a>
+                <a href="#" class="btn btn-outline-secondary btn-sm">Register</a>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- NAV -->
+    <nav class="nav mb-3">
+        <a class="nav-link text-muted" href="#">World</a>
+        <a class="nav-link text-muted" href="#">Tech</a>
+        <a class="nav-link text-muted" href="#">Design</a>
+        <a class="nav-link text-muted" href="#">Culture</a>
+        <a class="nav-link text-muted" href="#">Business</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <div class="jumbotron text-white rounded"
+         style="background-image: url('{% static 'images/cricket2.jpg' %}');
+                background-size: cover;
+                background-position: center;
+                background-blend-mode: overlay;
+                background-color: rgba(0,0,0,0.5);">
+
+        <h1>Featured Blog Post</h1>
+        <p>Welcome to GU Blog — share knowledge and ideas.</p>
+        <a href="#" class="text-white font-weight-bold">Continue reading...</a>
+    </div>
+
+    <!-- POSTS -->
+    <div class="row">
+
+        <div class="col-md-6 mb-3">
+            <div class="card">
+                <div class="card-body">
+                    <h4>Post Title One</h4>
+                    <small class="text-muted">Nov 11 | Admin</small>
+                    <p>Short description of the blog post content goes here.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <div class="card">
+                <div class="card-body">
+                    <h4>Post Title Two</h4>
+                    <small class="text-muted">Nov 12 | Admin</small>
+                    <p>Another sample blog post preview text.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MAIN + SIDEBAR -->
+    <div class="row mt-4">
+
+        <!-- MAIN CONTENT -->
+        <div class="col-md-8">
+
+            <h2>Sample Blog Post</h2>
+            <p class="text-muted">Jan 1, 2024 by Admin</p>
+
+            <p>
+                This is a demo blog post using Django + Bootstrap.
+                Later you can connect it with a database.
+            </p>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <div class="col-md-4">
+
+            <div class="p-3 bg-light rounded mb-3">
+                <h5>About</h5>
+                <p>This is a simple Django blog project.</p>
+            </div>
+
+            <div class="p-3">
+                <h5>Follow Us</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="text-center mt-4 p-3 bg-light">
+    <p>© 2026 GU Blog | Built with Django</p>
+</footer>
+
+</body>
+</html>
